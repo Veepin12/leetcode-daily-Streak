@@ -1,6 +1,32 @@
-# leetcode daily Streak
+# LeetCode Daily Streak
 
-# Question 1.
+A question-wise collection of C++ solutions to LeetCode and coding problems practiced in this repository.
+
+## Question Index
+
+| # | Problem | # | Problem |
+|---:|---|---:|---|
+| [1](#1-equal-sum-grid-cut) | Equal Sum Grid Cut | [18](#18-cyclically-rotate-matrix-layers) | Cyclically Rotate Matrix Layers |
+| [2](#2-equal-sum-grid-cut-with-one-discount) | Equal Sum Grid Cut with One Discount | [19](#19-separate-the-digits-in-an-array) | Separate the Digits in an Array |
+| [3](#3-matrix-similarity-after-cyclic-shifts) | Matrix Similarity After Cyclic Shifts | [20](#20-minimum-energy-to-finish-tasks) | Minimum Energy to Finish Tasks |
+| [4](#4-find-the-string-with-lcp) | Find the String with LCP | [21](#21-minimum-moves-to-make-array-complementary) | Minimum Moves to Make Array Complementary |
+| [5](#5-check-if-two-strings-can-be-made-equal) | Check if Two Strings Can Be Made Equal | [22](#22-check-if-the-array-is-good) | Check if the Array Is Good |
+| [6](#6-robots-collision) | Robots Collision | [23](#23-find-minimum-in-rotated-sorted-array) | Find Minimum in Rotated Sorted Array |
+| [7](#7-maximum-profit-grid-route) | Maximum Profit Grid Route | [24](#24-jump-game-arr) | Jump Game Arr |
+| [8](#8-mirror-frequency-sum) | Mirror Frequency Sum | [25](#25-find-the-longest-common-prefix) | Find the Longest Common Prefix |
+| [9](#9-walking-robot-simulation) | Walking Robot Simulation | [26](#26-search-in-rotated-sorted-array) | Search in Rotated Sorted Array |
+| [10](#10-the-robot) | The Robot | [27](#27-longest-common-suffix-query) | Longest Common Suffix Query |
+| [11](#11-xor-after-range-multiplication-queries) | XOR After Range Multiplication Queries | [28](#28-digit-score) | Digit Score |
+| [12](#12-minimum-distance-of-a-good-tuple) | Minimum Distance of a Good Tuple | [29](#29-maximum-number-of-items-from-sale-i) | Maximum Number of Items From Sale I |
+| [13](#13-find-nearest-index-for-target) | Find Nearest Index for Target | [30](#30-maximum-number-of-items-from-sale-ii) | Maximum Number of Items From Sale II |
+| [14](#14-robots-and-factories) | Robots and Factories | [31](#31-maximum-building-height) | Maximum Building Height |
+| [15](#15-shortest-distance-to-a-target-string-in-a-circular-array) | Shortest Distance to a Target String in a Circular Array | [32](#32-count-valid-zigzag-arrays) | Count Valid Zigzag Arrays |
+| [16](#16-minimum-hamming-distance-after-allowed-swaps) | Minimum Hamming Distance After Allowed Swaps | [33](#33-furthest-distance-after-n-moves) | Furthest Distance After N Moves |
+| [17](#17-detect-a-grid-cycle) | Detect a Grid Cycle |  | |
+
+---
+
+## 1. Equal Sum Grid Cut
 You are given an m x n matrix grid of positive integers. Your task is to determine if it is possible to make either one horizontal or one vertical cut on the grid such that:
 
 Each of the two resulting sections formed by the cut is non-empty.
