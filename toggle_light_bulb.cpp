@@ -23,6 +23,20 @@ class Solution{
         }
         reverse(ans.begin() , ans.end());
         return ans;
+
+
+        // other varient..
+
+        int res[101] = {};
+        for( int i : nums) res[i]++;
+
+        vector<int> ans;
+        for( int i = 1; i <= 100 ; i++){
+            if( res[i] & 1) ans.push_back(i);
+        }
+
+        return ans;
+
     }
 };
 int main(){
