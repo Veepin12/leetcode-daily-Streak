@@ -60,6 +60,37 @@ public:
         return "";
 
     }
+
+    string s( vector<string> & arr , int k){
+
+        int n = 0;
+
+        vector<string > dist;
+
+        for( int i = 0; i < n; i++){
+            bool isdist = true;
+            string curr = arr[i];
+
+            
+
+            for( int j = 0 ; j < n; i++){
+                if( j == i) continue;
+
+                if( arr[j] == curr){
+                    isdist = false;
+                    break;
+
+                }
+            }
+            if( isdist){
+                    dist.push_back(curr);
+                }
+        }
+
+        if( dist.size() < k) return "";
+
+        return dist[k - 1];
+    }
 };
 int main(){
     vector<string> nums = { "aaa" , "aa" , "a"};
